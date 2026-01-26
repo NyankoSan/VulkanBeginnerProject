@@ -10,9 +10,6 @@
 
 int main()
 {
-	Window window;
-	window.initialize(800, 600, "Test Window");
-	
 	VulkanRenderer vulkanRenderer;
 
 	if (vulkanRenderer.init() != EXIT_SUCCESS)
@@ -20,8 +17,13 @@ int main()
 		return EXIT_FAILURE;
 	}
 	
-	window.poll();
+	while (!vulkanRenderer.window.shouldClose())
+	{
+		glfwPollEvents();
+		vulkanRenderer.drawFrame();
+	}
 
+	vulkanRenderer.window.cleanup();
 	vulkanRenderer.cleanup();
 
 	return 0;

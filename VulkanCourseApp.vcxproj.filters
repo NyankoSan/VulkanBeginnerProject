@@ -13,6 +13,18 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Shader Files">
+      <UniqueIdentifier>{2f530b3c-a4d2-4eba-bfe8-454b22b50586}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Source Code">
+      <UniqueIdentifier>{c8dfc79c-8743-43a1-9952-f23568ec37c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Byte Code">
+      <UniqueIdentifier>{5e638512-ecc0-4264-a8dd-676f27d458da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utilities">
+      <UniqueIdentifier>{dcdf85d9-3f60-4468-b7ae-5d7311145ca0}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -35,5 +47,22 @@
     <ClInclude Include="Utilities.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shader.vert">
+      <Filter>Shader Files\Source Code</Filter>
+    </None>
+    <None Include="shader.frag">
+      <Filter>Shader Files\Source Code</Filter>
+    </None>
+    <None Include="frag.spv">
+      <Filter>Shader Files\Byte Code</Filter>
+    </None>
+    <None Include="vert.spv">
+      <Filter>Shader Files\Byte Code</Filter>
+    </None>
+    <None Include="compileShaders.bat">
+      <Filter>Utilities</Filter>
+    </None>
   </ItemGroup>
 </Project>
